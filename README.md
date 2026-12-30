@@ -1,15 +1,15 @@
 <div align="center">
 
-<img width="100%" src="./assets/hero-wave.svg" alt="David · 仲一唯" />
+<img width="100%" src="./assets/hero-wave.svg" alt="David Zhong" />
 
 <a href="http://42.121.118.102">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Hi%2C+I%27m+David+(%E4%BB%B2%E4%B8%80%E5%94%AF)+%E2%80%94+Southwest+University+%C2%B7+CCIS;Awards%3A+%E7%BB%8F%E7%AE%A1%E6%9D%AF%E4%B8%80%E7%AD%89%E5%A5%96+(3%2F140)+%C2%B7+%E5%85%A8%E5%9B%BD%E8%AE%A1%E8%AE%BE%E5%A4%A7%E8%B5%9B%E7%9C%81%E5%A5%96;Creator+of+JIXUE+%C2%B7+RoleChat+%C2%B7+SWUNet+%C2%B7+macTilt+Duo;macOS+%C2%B7+Android+%C2%B7+Windows+%C2%B7+Web+%C2%B7+MiniProgram" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Hi%2C+I%27m+David+Zhong+%E2%80%94+Full-Stack+%26+AI+Systems+Builder;Creator+of+JIXUE+%C2%B7+RoleChat+%C2%B7+SWUNet+%C2%B7+macTilt+Duo;macOS+%C2%B7+Android+%C2%B7+Windows+%C2%B7+Web+%C2%B7+MiniProgram" alt="Typing SVG" />
 </a>
 
 <p>
   🎓 <strong>西南大学 · 计算机与信息科学学院</strong> &nbsp;·&nbsp;
   📧 <a href="mailto:yiweipersonal@gmail.com">yiweipersonal@gmail.com</a> &nbsp;·&nbsp;
-  🌐 <a href="http://42.121.118.102">迹学 · JIXUE 在线体验</a>
+  🌐 <a href="http://42.121.118.102">JIXUE Live</a>
 </p>
 
 </div>
@@ -18,12 +18,18 @@
 
 ### ⚡ Featured Projects
 
-- <img src="https://raw.githubusercontent.com/yuangelaoge/jixue-business-plan/main/03-%E4%BA%A7%E5%93%81%E6%88%AA%E5%9B%BE/logo.png" width="18" height="18" align="absmiddle" /> **[迹学 · JIXUE](https://github.com/yuangelaoge/jixue-business-plan)** — 过程化合规写作记录与教培经营平台 · 经管杯一等奖（3/140）& 2026 全国计算机设计大赛省奖 · **[在线体验](http://42.121.118.102)**
-- <img src="https://raw.githubusercontent.com/yuangelaoge/rolechat/main/docs/logo.png" width="18" height="18" align="absmiddle" /> **[片刻 · RoleChat](https://github.com/yuangelaoge/rolechat)** — 原生 Android 多角色 AI 群聊、A→B 双模型无缝续写与双引擎流式语音 · **[v0.1.21 APK](https://github.com/yuangelaoge/rolechat/releases/latest)**
-- <img src="https://raw.githubusercontent.com/yuangelaoge/SWUNet/main/Mac%E7%89%88%E6%9C%AC/icon.png" width="18" height="18" align="absmiddle" /> **[SWUNet](https://github.com/yuangelaoge/SWUNet)** — 西南大学校园网双模式防互挤、认证服务器交叉校验与 `IP_BOUND_IF` 原生绕过 VPN/TUN 助手 · **[v1.0.1 DMG](https://github.com/yuangelaoge/SWUNet/releases/latest)**
-- <img src="https://raw.githubusercontent.com/yuangelaoge/macDuo/main/Resources/AppIcon.png" width="18" height="18" align="absmiddle" /> **[macTilt Duo](https://github.com/yuangelaoge/macDuo)** — MacBook 合盖空间透视重投影与渐进磨砂玻璃 Metal 动画（M5 真机验证）
-- <img src="https://raw.githubusercontent.com/yuangelaoge/ai-interview-assistant/main/docs/logo.png" width="18" height="18" align="absmiddle" /> **[AI Interview Assistant](https://github.com/yuangelaoge/ai-interview-assistant)** — Windows 置顶悬浮窗实时语音转写与快/深双模型技术面试助手
-- <img src="https://raw.githubusercontent.com/yuangelaoge/xuedu-miniprogram/main/docs/logo.png" width="18" height="18" align="absmiddle" /> **[学风督察小程序](https://github.com/yuangelaoge/xuedu-miniprogram)** — 学院内部排班调度、课堂巡查与 CloudBase PostgreSQL 协作平台
+<div align="center">
+
+<a href="https://github.com/yuangelaoge/jixue-business-plan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-jixue-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-jixue-light.svg" /><img width="49%" src="./assets/card-jixue-dark.svg" alt="JIXUE · 迹学" /></picture></a>
+<a href="https://github.com/yuangelaoge/rolechat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rolechat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rolechat-light.svg" /><img width="49%" src="./assets/card-rolechat-dark.svg" alt="RoleChat · 片刻" /></picture></a>
+
+<a href="https://github.com/yuangelaoge/SWUNet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-swunet-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-swunet-light.svg" /><img width="49%" src="./assets/card-swunet-dark.svg" alt="SWUNet" /></picture></a>
+<a href="https://github.com/yuangelaoge/macDuo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-macduo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-macduo-light.svg" /><img width="49%" src="./assets/card-macduo-dark.svg" alt="macTilt Duo" /></picture></a>
+
+<a href="https://github.com/yuangelaoge/ai-interview-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-interview-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-interview-light.svg" /><img width="49%" src="./assets/card-interview-dark.svg" alt="AI Interview Assistant" /></picture></a>
+<a href="https://github.com/yuangelaoge/xuedu-miniprogram"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-xuedu-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-xuedu-light.svg" /><img width="49%" src="./assets/card-xuedu-dark.svg" alt="学风督察小程序" /></picture></a>
+
+</div>
 
 ---
 
