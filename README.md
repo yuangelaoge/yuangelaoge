@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0D9488&height=175&section=header&text=David%20%C2%B7%20yuangelaoge&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Systems%20Builder%20%40%20Southwest%20University&descAlignY=60&descSize=15" alt="Header Wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0D9488&height=175&section=header&text=David%20%C2%B7%20yuangelaoge&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%C2%B7%20AI%20Systems%20Builder%20%40%20Southwest%20University&descAlignY=60&descSize=15" alt="Header Wave" />
 
 <a href="http://42.121.118.102">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Hi%2C+I%27m+David+%E2%80%94+Building+AI+Systems+%26+Native+Apps;Awards%3A+%E7%BB%8F%E7%AE%A1%E6%9D%AF%E4%B8%80%E7%AD%89%E5%A5%96+(3%2F140)+%C2%B7+%E5%85%A8%E5%9B%BD%E8%AE%A1%E8%AE%BE%E5%A4%A7%E8%B5%9B%E7%9C%81%E5%A5%96;Creator+of+JIXUE+%C2%B7+RoleChat+%C2%B7+SWUNet+%C2%B7+macTilt+Duo;macOS+%C2%B7+Android+%C2%B7+Windows+%C2%B7+Web+%C2%B7+MiniProgram" alt="Typing SVG" />
