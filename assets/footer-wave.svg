@@ -1,0 +1,65 @@
+<svg width="854" height="120" viewBox="0 0 854 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="footWave2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Back layer -->
+  <path d="M0 120 L0 68 Q 213.5 6 427 58 T 854 32 L854 120 Z" fill="url(#footWave2)" opacity="0.35">
+    <animate
+      attributeName="d"
+      dur="7.2s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="
+        M0 120 L0 68 Q 213.5 6 427 58 T 854 32 L854 120 Z;
+        M0 120 L0 26 Q 213.5 96 427 34 T 854 78 L854 120 Z;
+        M0 120 L0 68 Q 213.5 6 427 58 T 854 32 L854 120 Z
+      "
+    />
+  </path>
+
+  <!-- Mid layer -->
+  <path d="M0 120 L0 36 Q 213.5 92 427 42 T 854 76 L854 120 Z" fill="url(#footBg)" opacity="0.6">
+    <animate
+      attributeName="d"
+      dur="5.6s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="
+        M0 120 L0 36 Q 213.5 92 427 42 T 854 76 L854 120 Z;
+        M0 120 L0 74 Q 213.5 12 427 64 T 854 28 L854 120 Z;
+        M0 120 L0 36 Q 213.5 92 427 42 T 854 76 L854 120 Z
+      "
+    />
+  </path>
+
+  <!-- Front layer -->
+  <path d="M0 120 L0 62 Q 213.5 18 427 62 T 854 44 L854 120 Z" fill="url(#footBg)" opacity="0.94">
+    <animate
+      attributeName="d"
+      dur="6.4s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="
+        M0 120 L0 62 Q 213.5 18 427 62 T 854 44 L854 120 Z;
+        M0 120 L0 38 Q 213.5 88 427 38 T 854 72 L854 120 Z;
+        M0 120 L0 62 Q 213.5 18 427 62 T 854 44 L854 120 Z
+      "
+    />
+  </path>
+</svg>
