@@ -37,9 +37,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,kotlin,ts,java,py,react,spring,electron,postgres,redis,vite,tailwind&theme=dark&perline=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift,kotlin,ts,java,py,react,spring,electron,postgres,redis,vite,tailwind&theme=light&perline=12" />
-    <img src="https://skillicons.dev/icons?i=swift,kotlin,ts,java,py,react,spring,electron,postgres,redis,vite,tailwind&theme=dark&perline=12" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Ckotlin%2Cts%2Cjava%2Cpy%2Creact%2Cspring%2Celectron%2Cpostgres%2Credis%2Cvite%2Ctailwind&theme=dark&perline=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift%2Ckotlin%2Cts%2Cjava%2Cpy%2Creact%2Cspring%2Celectron%2Cpostgres%2Credis%2Cvite%2Ctailwind&theme=light&perline=12" />
+    <img src="https://skillicons.dev/icons?i=swift%2Ckotlin%2Cts%2Cjava%2Cpy%2Creact%2Cspring%2Celectron%2Cpostgres%2Credis%2Cvite%2Ctailwind&theme=dark&perline=12" alt="Tech Stack" />
   </picture>
 </div>
 
