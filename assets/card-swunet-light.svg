@@ -30,7 +30,7 @@
         font-size="12.5" font-weight="400" fill="#334155">西南大学校园网双模式防互挤助手</text>
 
   <text x="18" y="88" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',Helvetica,Arial,sans-serif"
-        font-size="11.5" font-weight="400" fill="#64748B">IP_BOUND_IF 绕过 VPN · 认证交叉校验</text>
+        font-size="11.5" font-weight="400" fill="#64748B">四端物理网卡直连 · 防互挤 · 多账号兜底</text>
 
   <line x1="18" y1="100" x2="392" y2="100" stroke="#E2E8F0" stroke-width="0.8" stroke-opacity="0.7"/>
 
