@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  🎓 <strong>西南大学 · 计算机与信息科学学院</strong> &nbsp;·&nbsp;
+  🎓 <strong>西南大学 · 计算机与信息科学学院 (Southwest University · CCIS)</strong> &nbsp;·&nbsp;
   📧 <a href="mailto:yiweipersonal@gmail.com">yiweipersonal@gmail.com</a> &nbsp;·&nbsp;
   🌐 <a href="http://42.121.118.102">JIXUE Live</a>
 </p>
