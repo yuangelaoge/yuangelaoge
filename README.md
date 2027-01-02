@@ -3,7 +3,7 @@
 <img width="100%" src="./assets/hero-wave.svg" alt="David Zhong" />
 
 <a href="http://42.121.118.102">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Hi%2C+I%27m+David+Zhong+%E2%80%94+Full-Stack+%26+AI+Systems+Builder;Creator+of+JIXUE+%C2%B7+RoleChat+%C2%B7+SWUNet+%C2%B7+macTilt+Duo;macOS+%C2%B7+Android+%C2%B7+Windows+%C2%B7+Web+%C2%B7+MiniProgram" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Hi%2C+I%27m+David+Zhong+%E2%80%94+Full-Stack+%26+AI+Systems+Builder;Creator+of+JIXUE+%C2%B7+SWUNet+%C2%B7+AI+Interview+%C2%B7+Xuedu;macOS+%C2%B7+Android+%C2%B7+Windows+%C2%B7+Web+%C2%B7+MiniProgram" alt="Typing SVG" />
 </a>
 
 <p>
@@ -21,10 +21,7 @@
 <div align="center">
 
 <a href="https://github.com/yuangelaoge/jixue-business-plan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-jixue-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-jixue-light.svg" /><img width="49%" src="./assets/card-jixue-dark.svg" alt="JIXUE · 迹学" /></picture></a>
-<a href="https://github.com/yuangelaoge/rolechat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rolechat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rolechat-light.svg" /><img width="49%" src="./assets/card-rolechat-dark.svg" alt="RoleChat · 片刻" /></picture></a>
-
 <a href="https://github.com/yuangelaoge/SWUNet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-swunet-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-swunet-light.svg" /><img width="49%" src="./assets/card-swunet-dark.svg" alt="SWUNet" /></picture></a>
-<a href="https://github.com/yuangelaoge/macDuo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-macduo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-macduo-light.svg" /><img width="49%" src="./assets/card-macduo-dark.svg" alt="macTilt Duo" /></picture></a>
 
 <a href="https://github.com/yuangelaoge/ai-interview-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-interview-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-interview-light.svg" /><img width="49%" src="./assets/card-interview-dark.svg" alt="AI Interview Assistant" /></picture></a>
 <a href="https://github.com/yuangelaoge/xuedu-miniprogram"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-xuedu-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-xuedu-light.svg" /><img width="49%" src="./assets/card-xuedu-dark.svg" alt="学风督察小程序" /></picture></a>
